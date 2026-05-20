@@ -1,0 +1,8 @@
+# gitignore
+__pycache__/
+.venv/
+data/
+models/
+results/
+logs/
+.env
